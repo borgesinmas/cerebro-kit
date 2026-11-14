@@ -1,0 +1,12 @@
+{
+  "name": "cerebro-kit",
+  "owner": { "name": "borgesinmas" },
+  "description": "Kit común de los cerebros: skills para trabajar con la memoria compartida de un negocio desde Claude Code.",
+  "plugins": [
+    {
+      "name": "cerebro",
+      "source": "./plugins/cerebro",
+      "description": "Arranque, cierre, consultar y guardar en la memoria, nuevo espacio, revisión semanal, guardar documentos y configurar la IA de cada persona."
+    }
+  ]
+}

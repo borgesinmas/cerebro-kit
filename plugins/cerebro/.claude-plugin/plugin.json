@@ -1,0 +1,7 @@
+{
+  "name": "cerebro",
+  "version": "0.1.0",
+  "description": "Forma de trabajar con el cerebro (memoria compartida) de un negocio: arranque, cierre, consultar, guardar, nuevo espacio, revisión semanal, guardar documentos y configurar la IA. Funciona con el conector del cerebro, sin acceso a su repositorio.",
+  "author": { "name": "borgesinmas" },
+  "keywords": ["cerebro", "memoria", "mcp"]
+}
